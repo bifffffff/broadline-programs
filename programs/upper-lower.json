@@ -4,7 +4,7 @@
  "status": "Approved 2026-12-17.",
  "sessionCapMinutes": 45,
  "warnAtMinutes": 40,
- "warmup": "Treadmill walk: 10 min in weeks 1-2 and on Saturday, 5 min from week 3. Warm-up sets for the first lifts are in each lift's cue. Isolation and ab work needs none.",
+ "warmup": "Easy treadmill walk first. Warm-up sets show on the lifts that need them. Isolation and ab work needs none.",
  "bodyweightNote": "Weigh 3 mornings a week. Target from week 3: +0.25 to +0.5 lb a week.",
  "progression": {
   "rpeOverTargetForHold": 1,
@@ -18,7 +18,8 @@
    "straightSets": 2,
    "supersetRounds": 2,
    "rpe": 6,
-   "note": "Week 1: RPE 6 (4 reps left). About 60-70% of your September working weight."
+   "note": "Week 1: RPE 6 (4 reps left). About 60-70% of your September working weight.",
+   "walkMinutes": 10
   },
   {
    "week": 2,
@@ -26,9 +27,12 @@
    "straightSets": 3,
    "supersetRounds": 2,
    "rpe": 7,
-   "note": "Week 2: RPE 7 (3 reps left). Add load where week 1 felt like RPE 5 or less."
+   "note": "Week 2: RPE 7 (3 reps left). Add load where week 1 felt like RPE 5 or less.",
+   "walkMinutes": 10,
+   "pairFirstSets": 3
   }
  ],
+ "walkMinutes": 5,
  "exercises": [
   {
    "id": "ab_wheel_knees",
@@ -472,13 +476,14 @@
       {
        "exercise": "incline_chest_press",
        "swap": "low_incline_db_press",
-       "sets": 3,
+       "sets": 4,
        "repsMin": 6,
        "repsMax": 10,
        "rpe": 8,
        "restSec": 0,
        "tempo": "3-1-1-0",
-       "cue": "Plan: 4 sets. Tap + Set for the last one, without the partner. Warm-up: 2 sets, about 50% and 75% of working load x 6. Pin shoulder blades back and down. Drive through mid-palm."
+       "cue": "Pin shoulder blades back and down. Drive through mid-palm.",
+       "warmupSets": 2
       },
       {
        "exercise": "straight_arm_pulldown",
@@ -576,13 +581,15 @@
      "items": [
       {
        "exercise": "leg_press",
+       "swap": "db_split_squat",
        "sets": 3,
        "repsMin": 8,
        "repsMax": 12,
        "rpe": 8,
        "restSec": 0,
        "tempo": "3-1-1-0",
-       "cue": "Warm-up: 2 sets, about 50% and 75% of working load x 6. Stop before your low back peels off the pad."
+       "cue": "Stop before your low back peels off the pad.",
+       "warmupSets": 2
       },
       {
        "exercise": "seated_db_lateral",
@@ -609,7 +616,8 @@
        "rpe": 8,
        "restSec": 0,
        "tempo": "2-0-1-2",
-       "cue": "Warm-up: 1 set, about 60% x 6. Ribs down. Stop at hip lockout. No arch."
+       "cue": "Ribs down. Stop at hip lockout. No arch.",
+       "warmupSets": 1
       },
       {
        "exercise": "seated_db_hammer_curl",
@@ -692,13 +700,14 @@
       {
        "exercise": "flat_chest_press",
        "swap": "flat_db_press_neutral",
-       "sets": 3,
+       "sets": 4,
        "repsMin": 6,
        "repsMax": 10,
        "rpe": 8,
        "restSec": 0,
        "tempo": "3-1-1-0",
-       "cue": "Plan: 4 sets. Tap + Set for the last one, without the partner. Warm-up: 2 sets, about 50% and 75% of working load x 6. Reach a full stretch. Don't let shoulders roll forward."
+       "cue": "Reach a full stretch. Don't let shoulders roll forward.",
+       "warmupSets": 2
       },
       {
        "exercise": "cable_y_raise",
@@ -725,7 +734,8 @@
        "rpe": 8,
        "restSec": 0,
        "tempo": "2-0-1-1",
-       "cue": "Warm-up: 1 set, about 60% x 6. Chest on pad. Torso stays still. No rocking."
+       "cue": "Chest on pad. Torso stays still. No rocking.",
+       "warmupSets": 1
       },
       {
        "exercise": "dead_bug",
@@ -803,7 +813,8 @@
        "rpe": 8,
        "restSec": 0,
        "tempo": "2-0-1-2",
-       "cue": "Warm-up: 2 sets, about 50% and 75% of working load x 6. Chin tucked. Shins vertical at the top."
+       "cue": "Chin tucked. Shins vertical at the top.",
+       "warmupSets": 2
       },
       {
        "exercise": "db_wrist_curl",
@@ -929,13 +940,13 @@
       {
        "exercise": "dead_bug",
        "swap": "rkc_plank",
-       "sets": 2,
+       "sets": 3,
        "repsMin": 8,
        "repsMax": 10,
        "rpe": 8,
        "restSec": 0,
        "tempo": "3-0-3-0",
-       "cue": "Plan: 3 sets. Tap + Set for the last one, without the partner. Exhale fully. Low back stays pressed to floor."
+       "cue": "Exhale fully. Low back stays pressed to floor."
       },
       {
        "exercise": "reverse_pec_deck",
@@ -951,7 +962,19 @@
      ]
     }
    ],
-   "optional": true
+   "optional": true,
+   "walkMinutes": 10,
+   "rampOverrides": [
+    {
+     "week": 1,
+     "note": "Week 1: skip Saturday."
+    },
+    {
+     "week": 2,
+     "rounds": 2,
+     "note": "Week 2: optional, 2 rounds each."
+    }
+   ]
   }
  ]
 }

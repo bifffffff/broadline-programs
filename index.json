@@ -1,19 +1,19 @@
 {
- "schemaVersion": 1,
- "programs": [
-  {
-   "id": "upper-lower",
-   "name": "Size & Aesthetics: Upper/Lower",
-   "file": "programs/upper-lower.json",
-   "version": "2026-12-17",
-   "sha256": "6a86ece81e8f0580b4fbb02b863cc6874d16a557293ada95c7b45b297b2727c3"
-  },
-  {
-   "id": "body-part-split",
-   "name": "Body-Part Split",
-   "file": "programs/body-part-split.json",
-   "version": "2026-12-17",
-   "sha256": "2fb0ab0ec44b95082f302f318b81855cbe158ed4fba8745df574573d30cc60b9"
-  }
- ]
+  "schemaVersion": 1,
+  "programs": [
+    {
+      "id": "upper-lower",
+      "name": "Size & Aesthetics: Upper/Lower",
+      "file": "programs/upper-lower.json",
+      "version": "2026-12-18",
+      "sha256": "a481306acde5dea93366fc3a7ce3c39beb708494a35f0f3ef64c2722fad1de04"
+    },
+    {
+      "id": "body-part-split",
+      "name": "Body-Part Split",
+      "file": "programs/body-part-split.json",
+      "version": "2026-12-18",
+      "sha256": "b2a0940bb77b1d1aab3995b1ab7e3ee3c1511885dbd0fdc14aeb84073d602b2b"
+    }
+  ]
 }
