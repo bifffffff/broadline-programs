@@ -1,0 +1,987 @@
+{
+ "schemaVersion": 1,
+ "name": "Body-Part Split",
+ "status": "Approved 2026-12-17.",
+ "sessionCapMinutes": 45,
+ "warnAtMinutes": 40,
+ "warmup": "Treadmill walk: 10 min in weeks 1-2 and on Saturday, 5 min from week 3. Warm-up sets for the first lifts are in each lift's cue. Isolation and ab work needs none.",
+ "bodyweightNote": "Weigh 3 mornings a week. Target from week 3: +0.25 to +0.5 lb a week.",
+ "progression": {
+  "rpeOverTargetForHold": 1,
+  "holdsBeforeReset": 2,
+  "resetPercent": 10
+ },
+ "ramp": [
+  {
+   "week": 1,
+   "firstLiftSets": 2,
+   "straightSets": 2,
+   "supersetRounds": 2,
+   "rpe": 6,
+   "note": "Week 1: RPE 6 (4 reps left). About 60-70% of your September working weight."
+  },
+  {
+   "week": 2,
+   "firstLiftSets": 3,
+   "straightSets": 3,
+   "supersetRounds": 2,
+   "rpe": 7,
+   "note": "Week 2: RPE 7 (3 reps left). Add load where week 1 felt like RPE 5 or less."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "ab_wheel_knees",
+   "name": "Ab wheel from knees, short range",
+   "image": "Ab_Roller",
+   "noLoad": true,
+   "jump": "No load. Roll 2-3 inches further out.",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "id": "band_pull_apart",
+   "name": "Band pull-apart",
+   "jump": "Next band",
+   "muscles": [
+    "rear delts"
+   ]
+  },
+  {
+   "id": "barbell_hip_thrust",
+   "name": "Barbell hip thrust, back on bench",
+   "image": "Barbell_Hip_Thrust",
+   "jump": "10-20 lb",
+   "muscles": [
+    "glutes"
+   ]
+  },
+  {
+   "id": "cable_curl_straight",
+   "name": "Cable curl, straight bar",
+   "image": "Standing_Biceps_Cable_Curl",
+   "jump": "1 pin",
+   "muscles": [
+    "biceps"
+   ]
+  },
+  {
+   "id": "cable_rear_delt_fly",
+   "name": "Seated cable rear delt fly",
+   "image": "Cable_Rear_Delt_Fly",
+   "jump": "1 pin",
+   "muscles": [
+    "rear delts"
+   ]
+  },
+  {
+   "id": "cable_reverse_curl",
+   "name": "Cable reverse curl",
+   "image": "Reverse_Cable_Curl",
+   "jump": "1 pin",
+   "muscles": [
+    "forearms"
+   ]
+  },
+  {
+   "id": "cable_wrist_curl",
+   "name": "Cable wrist curl",
+   "image": "Cable_Wrist_Curl",
+   "jump": "1 pin",
+   "muscles": [
+    "forearms"
+   ]
+  },
+  {
+   "id": "cable_y_raise",
+   "name": "Cable Y-raise, both arms",
+   "image": null,
+   "jump": "1 pin",
+   "muscles": [
+    "side delts",
+    "rear delts"
+   ]
+  },
+  {
+   "id": "captains_chair_knee_raise",
+   "name": "Captain's chair knee raise",
+   "image": "Knee_Hip_Raise_On_Parallel_Bars",
+   "noLoad": true,
+   "jump": "No load. Add a 2 s top pause, then move to straight-leg raises.",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "id": "chest_supported_db_row",
+   "name": "Chest-supported DB row on incline bench",
+   "image": "Dumbbell_Incline_Row",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "back"
+   ]
+  },
+  {
+   "id": "db_lying_triceps_ext",
+   "name": "DB lying triceps extension, neutral grip",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "triceps"
+   ]
+  },
+  {
+   "id": "db_split_squat",
+   "name": "DB split squat, DBs at sides",
+   "image": "Split_Squat_with_Dumbbells",
+   "jump": "5 lb per DB",
+   "perSide": true,
+   "muscles": [
+    "quads",
+    "glutes"
+   ]
+  },
+  {
+   "id": "db_wrist_curl",
+   "name": "DB wrist curl, forearms on bench",
+   "image": "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench",
+   "jump": "5 lb",
+   "muscles": [
+    "forearms"
+   ]
+  },
+  {
+   "id": "dead_bug",
+   "name": "Dead bug",
+   "image": "Dead_Bug",
+   "noLoad": true,
+   "perSide": true,
+   "jump": "No load. Slow to 4 s, then straighten the arms and legs further.",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "id": "ez_reverse_curl",
+   "name": "EZ-bar reverse curl",
+   "image": "Reverse_Barbell_Curl",
+   "jump": "5 lb",
+   "muscles": [
+    "forearms"
+   ]
+  },
+  {
+   "id": "flat_chest_press",
+   "name": "Arsenal flat chest press",
+   "image": "Leverage_Chest_Press",
+   "jump": "Smallest plate or 1 pin",
+   "muscles": [
+    "chest"
+   ]
+  },
+  {
+   "id": "flat_db_fly",
+   "name": "Flat DB fly",
+   "image": "Dumbbell_Flyes",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "chest"
+   ]
+  },
+  {
+   "id": "flat_db_press_neutral",
+   "name": "Flat DB press, neutral grip",
+   "image": "Dumbbell_Bench_Press_with_Neutral_Grip",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "chest"
+   ]
+  },
+  {
+   "id": "hip_thrust_machine",
+   "name": "Arsenal hip thrust",
+   "image": "Barbell_Hip_Thrust",
+   "jump": "10-20 lb",
+   "muscles": [
+    "glutes"
+   ],
+   "extraLoadCheck": "2 s top hold on every rep"
+  },
+  {
+   "id": "incline_chest_press",
+   "name": "Arsenal incline chest press",
+   "image": "Leverage_Incline_Chest_Press",
+   "jump": "Smallest plate or 1 pin",
+   "muscles": [
+    "chest"
+   ]
+  },
+  {
+   "id": "incline_db_curl",
+   "name": "Incline DB curl, back on 45° bench",
+   "image": "Alternate_Incline_Dumbbell_Curl",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "biceps"
+   ]
+  },
+  {
+   "id": "incline_db_fly",
+   "name": "Incline DB fly (30°)",
+   "image": "Incline_Dumbbell_Flyes",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "chest"
+   ]
+  },
+  {
+   "id": "lat_pulldown_neutral",
+   "name": "Arsenal lat pulldown, neutral grip",
+   "image": "V-Bar_Pulldown",
+   "jump": "1 pin",
+   "muscles": [
+    "lats"
+   ]
+  },
+  {
+   "id": "lean_away_cable_lateral",
+   "name": "Lean-away single-arm cable lateral raise",
+   "image": "Cable_Seated_Lateral_Raise",
+   "jump": "1 pin",
+   "perSide": true,
+   "muscles": [
+    "side delts"
+   ]
+  },
+  {
+   "id": "leg_extension",
+   "name": "Arsenal leg extension",
+   "image": "Leg_Extensions",
+   "jump": "1 pin",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "leg_press",
+   "name": "Arsenal leg press",
+   "image": "Leg_Press",
+   "jump": "10-20 lb",
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "extraLoadCheck": "Depth unchanged"
+  },
+  {
+   "id": "leg_press_calf_press",
+   "name": "Leg press calf press",
+   "image": "Calf_Press_On_The_Leg_Press_Machine",
+   "jump": "10 lb",
+   "muscles": [
+    "calves"
+   ]
+  },
+  {
+   "id": "leg_press_low_narrow",
+   "name": "Leg press, feet low and narrow",
+   "image": "Narrow_Stance_Leg_Press",
+   "jump": "10-20 lb",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "low_high_cable_fly",
+   "name": "Low-to-high cable fly",
+   "image": "Low_Cable_Crossover",
+   "jump": "1 pin",
+   "muscles": [
+    "chest"
+   ]
+  },
+  {
+   "id": "low_incline_db_press",
+   "name": "Low-incline DB press (30°), neutral grip",
+   "image": "Incline_Dumbbell_Bench_With_Palms_Facing_In",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "chest"
+   ]
+  },
+  {
+   "id": "lying_bent_knee_leg_raise",
+   "name": "Lying bent-knee leg raise on bench",
+   "image": "Flat_Bench_Lying_Leg_Raise",
+   "noLoad": true,
+   "jump": "No load. Slow the lowering, then straighten the legs.",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "id": "pallof_press",
+   "name": "Cable Pallof press, half-kneeling",
+   "image": "Pallof_Press",
+   "perSide": true,
+   "jump": "1 pin",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "id": "pec_fly",
+   "name": "Arsenal pec fly",
+   "image": "Butterfly",
+   "jump": "1 pin",
+   "muscles": [
+    "chest"
+   ]
+  },
+  {
+   "id": "reverse_pec_deck",
+   "name": "Arsenal reverse pec deck",
+   "image": "Reverse_Machine_Flyes",
+   "jump": "1 pin",
+   "muscles": [
+    "rear delts"
+   ]
+  },
+  {
+   "id": "rkc_plank",
+   "name": "RKC plank, 20-30 s",
+   "image": "Plank",
+   "noLoad": true,
+   "timed": true,
+   "jump": "No load. Add 5 s.",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "id": "rope_pushdown",
+   "name": "Cable rope pushdown",
+   "image": "Triceps_Pushdown_-_Rope_Attachment",
+   "jump": "1 pin",
+   "muscles": [
+    "triceps"
+   ]
+  },
+  {
+   "id": "seated_cable_overhead_ext",
+   "name": "Seated single-arm cable overhead extension, back on upright bench",
+   "jump": "1 pin",
+   "muscles": [
+    "triceps"
+   ],
+   "perSide": true
+  },
+  {
+   "id": "seated_calf_raise",
+   "name": "Seated calf raise",
+   "image": "Seated_Calf_Raise",
+   "jump": "Smallest plate",
+   "muscles": [
+    "calves"
+   ]
+  },
+  {
+   "id": "seated_db_curl",
+   "name": "Seated DB curl, back supported",
+   "image": "Alternate_Incline_Dumbbell_Curl",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "biceps"
+   ]
+  },
+  {
+   "id": "seated_db_lateral",
+   "name": "Seated DB lateral raise, back on pad",
+   "image": "Seated_Side_Lateral_Raise",
+   "jump": "2.5-5 lb per DB",
+   "muscles": [
+    "side delts"
+   ]
+  },
+  {
+   "id": "seated_db_press_supported",
+   "name": "Seated DB shoulder press, neutral grip, back supported",
+   "jump": "5 lb per DB",
+   "muscles": [
+    "front delts",
+    "triceps"
+   ]
+  },
+  {
+   "id": "seated_leg_curl",
+   "name": "Seated leg curl",
+   "image": "Seated_Leg_Curl",
+   "jump": "1 pin",
+   "muscles": [
+    "hamstrings"
+   ]
+  },
+  {
+   "id": "seated_row_neutral",
+   "name": "Arsenal seated row, neutral grip",
+   "image": "Seated_Cable_Rows",
+   "jump": "1 pin or smallest plate",
+   "muscles": [
+    "back"
+   ]
+  },
+  {
+   "id": "shoulder_press_machine",
+   "name": "Arsenal shoulder press, seated, neutral grip if offered",
+   "jump": "Smallest plate or 1 pin",
+   "muscles": [
+    "front delts",
+    "triceps"
+   ]
+  },
+  {
+   "id": "side_plank",
+   "name": "Side plank, 20-30 s per side",
+   "image": null,
+   "noLoad": true,
+   "timed": true,
+   "perSide": true,
+   "jump": "No load. Add 5 s.",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "id": "single_arm_cable_pulldown",
+   "name": "Single-arm seated cable pulldown",
+   "image": "One_Arm_Lat_Pulldown",
+   "jump": "1 pin",
+   "perSide": true,
+   "muscles": [
+    "lats"
+   ]
+  },
+  {
+   "id": "single_leg_leg_press",
+   "name": "Single-leg leg press",
+   "image": "Leg_Press",
+   "jump": "10 lb",
+   "perSide": true,
+   "muscles": [
+    "quads",
+    "glutes"
+   ]
+  },
+  {
+   "id": "stability_ball_rollout",
+   "name": "Stability ball rollout",
+   "image": null,
+   "noLoad": true,
+   "jump": "No load. Roll further out.",
+   "muscles": [
+    "abs"
+   ]
+  },
+  {
+   "id": "standing_cable_leg_curl",
+   "name": "Standing single-leg cable curl, ankle strap, hands on rack",
+   "image": null,
+   "jump": "1 pin",
+   "perSide": true,
+   "muscles": [
+    "hamstrings"
+   ]
+  },
+  {
+   "id": "straight_arm_pulldown",
+   "name": "Half-kneeling straight-arm cable pulldown",
+   "jump": "1 pin",
+   "muscles": [
+    "lats"
+   ]
+  },
+  {
+   "id": "straight_bar_pushdown",
+   "name": "Straight-bar cable pushdown",
+   "image": "Triceps_Pushdown",
+   "jump": "1 pin",
+   "muscles": [
+    "triceps"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "id": "split_mon",
+   "weekday": 1,
+   "title": "Chest + triceps",
+   "focus": "Chest, triceps, abs",
+   "blocks": [
+    {
+     "label": "1",
+     "items": [
+      {
+       "exercise": "incline_chest_press",
+       "swap": "low_incline_db_press",
+       "sets": 3,
+       "repsMin": 6,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 0,
+       "tempo": "3-1-1-0",
+       "cue": "Plan: 4 sets. Tap + Set for the last one, without the partner. Warm-up: 2 sets, about 50% and 75% of working load x 6. Pin shoulder blades back and down. Drive through mid-palm."
+      },
+      {
+       "exercise": "captains_chair_knee_raise",
+       "swap": "lying_bent_knee_leg_raise",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 120,
+       "tempo": "2-0-1-1",
+       "cue": "Curl pelvis up at the top. No swinging."
+      }
+     ]
+    },
+    {
+     "label": "2",
+     "items": [
+      {
+       "exercise": "flat_chest_press",
+       "swap": "flat_db_press_neutral",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 12,
+       "rpe": 8,
+       "restSec": 90,
+       "tempo": "3-1-1-0",
+       "cue": "Reach a full stretch. Don't let shoulders roll forward."
+      }
+     ]
+    },
+    {
+     "label": "3",
+     "items": [
+      {
+       "exercise": "pec_fly",
+       "swap": "flat_db_fly",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 0,
+       "tempo": "3-0-1-1",
+       "cue": "Squeeze 1 s with hands together. Elbows soft and fixed."
+      },
+      {
+       "exercise": "rope_pushdown",
+       "swap": "straight_bar_pushdown",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 12,
+       "rpe": 9,
+       "restSec": 45,
+       "tempo": "2-0-1-1",
+       "cue": "Elbows pinned to ribs. Split rope at the bottom."
+      }
+     ]
+    },
+    {
+     "label": "4",
+     "items": [
+      {
+       "exercise": "low_high_cable_fly",
+       "swap": "incline_db_fly",
+       "sets": 2,
+       "repsMin": 12,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 0,
+       "tempo": "2-0-1-1",
+       "cue": "Scoop up to chin height. Squeeze 1 s."
+      },
+      {
+       "exercise": "seated_cable_overhead_ext",
+       "swap": "db_lying_triceps_ext",
+       "sets": 2,
+       "repsMin": 10,
+       "repsMax": 12,
+       "rpe": 9,
+       "restSec": 45,
+       "tempo": "3-0-1-0",
+       "cue": "Plan: 3 sets. Tap + Set for the last one, without the partner. Back on the pad, ribs down. Elbow points up."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "split_tue",
+   "weekday": 2,
+   "title": "Back + biceps",
+   "focus": "Lats, mid back, biceps, abs",
+   "blocks": [
+    {
+     "label": "1",
+     "items": [
+      {
+       "exercise": "lat_pulldown_neutral",
+       "swap": "single_arm_cable_pulldown",
+       "sets": 3,
+       "repsMin": 6,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 0,
+       "tempo": "3-0-1-1",
+       "cue": "Plan: 4 sets. Tap + Set for the last one, without the partner. Warm-up: 2 sets, about 50% and 75% of working load x 6. Pull elbows to back pockets. Chest stays tall."
+      },
+      {
+       "exercise": "dead_bug",
+       "swap": "rkc_plank",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 105,
+       "tempo": "3-0-3-0",
+       "cue": "Exhale fully. Low back stays pressed to floor."
+      }
+     ]
+    },
+    {
+     "label": "2",
+     "items": [
+      {
+       "exercise": "seated_row_neutral",
+       "swap": "chest_supported_db_row",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 12,
+       "rpe": 8,
+       "restSec": 90,
+       "tempo": "2-0-1-1",
+       "cue": "Chest on pad. Torso stays still. No rocking."
+      }
+     ]
+    },
+    {
+     "label": "3",
+     "items": [
+      {
+       "exercise": "straight_arm_pulldown",
+       "swap": "single_arm_cable_pulldown",
+       "sets": 3,
+       "repsMin": 12,
+       "repsMax": 15,
+       "rpe": 8,
+       "restSec": 0,
+       "tempo": "2-0-1-1",
+       "cue": "Torso tall, ribs down. Sweep the bar to your thighs."
+      },
+      {
+       "exercise": "cable_curl_straight",
+       "swap": "seated_db_curl",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 12,
+       "rpe": 9,
+       "restSec": 45,
+       "tempo": "3-0-1-1",
+       "cue": "Elbows stay at your sides. No hip drive."
+      }
+     ]
+    },
+    {
+     "label": "4",
+     "items": [
+      {
+       "exercise": "incline_db_curl",
+       "swap": "seated_db_curl",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 12,
+       "rpe": 9,
+       "restSec": 45,
+       "tempo": "3-0-1-1",
+       "cue": "Arms hang straight down. Curl without moving the elbows."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "split_thu",
+   "weekday": 4,
+   "title": "Shoulders + forearms",
+   "focus": "Delts, forearms, abs",
+   "blocks": [
+    {
+     "label": "1",
+     "items": [
+      {
+       "exercise": "shoulder_press_machine",
+       "swap": "seated_db_press_supported",
+       "sets": 3,
+       "repsMin": 6,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 0,
+       "tempo": "3-0-1-0",
+       "cue": "Plan: 4 sets. Tap + Set for the last one, without the partner. Warm-up: 2 sets, about 50% and 75% of working load x 6. Back flat on the pad. Press slightly forward of the face."
+      },
+      {
+       "exercise": "pallof_press",
+       "swap": "side_plank",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 105,
+       "tempo": "2-2-2-0",
+       "cue": "Hips square. Resist the turn. Hold 2 s."
+      }
+     ]
+    },
+    {
+     "label": "2",
+     "items": [
+      {
+       "exercise": "seated_db_lateral",
+       "swap": "lean_away_cable_lateral",
+       "sets": 3,
+       "repsMin": 12,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 0,
+       "tempo": "2-0-1-1",
+       "cue": "Lead with elbows. Stop at shoulder height."
+      },
+      {
+       "exercise": "db_wrist_curl",
+       "swap": "cable_wrist_curl",
+       "sets": 3,
+       "repsMin": 15,
+       "repsMax": 20,
+       "rpe": 9,
+       "restSec": 45,
+       "tempo": "2-0-1-1",
+       "cue": "Let the DB roll to fingertips. Curl back up."
+      }
+     ]
+    },
+    {
+     "label": "3",
+     "items": [
+      {
+       "exercise": "cable_y_raise",
+       "swap": "seated_db_lateral",
+       "sets": 3,
+       "repsMin": 12,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 0,
+       "tempo": "2-0-1-1",
+       "cue": "Thumbs up. Raise in a Y, slightly in front."
+      },
+      {
+       "exercise": "reverse_pec_deck",
+       "swap": "cable_rear_delt_fly",
+       "sets": 3,
+       "repsMin": 12,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 45,
+       "tempo": "2-0-1-1",
+       "cue": "Arms wide and long. Don't shrug."
+      }
+     ]
+    },
+    {
+     "label": "4",
+     "items": [
+      {
+       "exercise": "ez_reverse_curl",
+       "swap": "cable_reverse_curl",
+       "sets": 3,
+       "repsMin": 12,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 45,
+       "tempo": "2-0-1-1",
+       "cue": "Knuckles up. Wrists straight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "split_fri",
+   "weekday": 5,
+   "title": "Legs",
+   "focus": "Quads, glutes, hams, calves, abs",
+   "blocks": [
+    {
+     "label": "1",
+     "items": [
+      {
+       "exercise": "leg_press",
+       "swap": "db_split_squat",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 12,
+       "rpe": 8,
+       "restSec": 0,
+       "tempo": "3-1-1-0",
+       "cue": "Warm-up: 2 sets, about 50% and 75% of working load x 6. Stop before your low back peels off the pad."
+      },
+      {
+       "exercise": "seated_calf_raise",
+       "swap": "leg_press_calf_press",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 120,
+       "tempo": "2-2-1-1",
+       "cue": "2 s stretch at the bottom. Full range."
+      }
+     ]
+    },
+    {
+     "label": "2",
+     "items": [
+      {
+       "exercise": "hip_thrust_machine",
+       "swap": "barbell_hip_thrust",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 12,
+       "rpe": 8,
+       "restSec": 0,
+       "tempo": "2-0-1-2",
+       "cue": "Warm-up: 1 set, about 60% x 6. Ribs down. Stop at hip lockout. No arch."
+      },
+      {
+       "exercise": "ab_wheel_knees",
+       "swap": "stability_ball_rollout",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 12,
+       "rpe": 8,
+       "restSec": 105,
+       "tempo": "3-0-2-0",
+       "cue": "Squeeze glutes. Stop before low back arches."
+      }
+     ]
+    },
+    {
+     "label": "3",
+     "items": [
+      {
+       "exercise": "db_split_squat",
+       "swap": "single_leg_leg_press",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 12,
+       "rpe": 8,
+       "restSec": 60,
+       "tempo": "3-0-1-0",
+       "cue": "Torso upright. Back knee straight down."
+      }
+     ]
+    },
+    {
+     "label": "4",
+     "items": [
+      {
+       "exercise": "leg_extension",
+       "swap": "leg_press_low_narrow",
+       "sets": 3,
+       "repsMin": 12,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 0,
+       "tempo": "2-0-1-1",
+       "cue": "Hold 1 s at the top. Hips stay on seat."
+      },
+      {
+       "exercise": "seated_leg_curl",
+       "swap": "standing_cable_leg_curl",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 45,
+       "tempo": "3-0-1-1",
+       "cue": "Back flat on the pad. Squeeze 1 s at full curl."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "split_sat",
+   "weekday": 6,
+   "title": "Optional abs and maintenance",
+   "focus": "Abs, light rear delts",
+   "blocks": [
+    {
+     "label": "1",
+     "items": [
+      {
+       "exercise": "captains_chair_knee_raise",
+       "swap": "lying_bent_knee_leg_raise",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 0,
+       "tempo": "2-0-1-1",
+       "cue": "Curl pelvis up. Lower slowly."
+      },
+      {
+       "exercise": "pallof_press",
+       "swap": "side_plank",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 60,
+       "tempo": "2-2-2-0",
+       "cue": "Hips square. Resist the turn. Hold 2 s."
+      }
+     ]
+    },
+    {
+     "label": "2",
+     "items": [
+      {
+       "exercise": "dead_bug",
+       "swap": "rkc_plank",
+       "sets": 2,
+       "repsMin": 8,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 0,
+       "tempo": "3-0-3-0",
+       "cue": "Plan: 3 sets. Tap + Set for the last one, without the partner. Exhale fully. Low back stays pressed to floor."
+      },
+      {
+       "exercise": "reverse_pec_deck",
+       "swap": "band_pull_apart",
+       "sets": 2,
+       "repsMin": 15,
+       "repsMax": 20,
+       "rpe": 7,
+       "restSec": 60,
+       "tempo": "2-0-1-1",
+       "cue": "Arms wide and long. Don't shrug."
+      }
+     ]
+    }
+   ],
+   "optional": true
+  }
+ ]
+}
