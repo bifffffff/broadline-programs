@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "name": "Body-Part Split",
- "status": "Approved 2026-12-17.",
+ "status": "Approved Approved by Chris 2026-12-17; same-station fix 2026-12-22.",
  "sessionCapMinutes": 45,
  "warnAtMinutes": 40,
  "warmup": "Easy treadmill walk first. Warm-up sets show on the lifts that need them. Isolation and ab work needs none.",
@@ -278,15 +278,6 @@
    "extraLoadCheck": "Depth unchanged"
   },
   {
-   "id": "leg_press_calf_press",
-   "name": "Leg press calf press",
-   "image": "Calf_Press_On_The_Leg_Press_Machine",
-   "jump": "10 lb",
-   "muscles": [
-    "calves"
-   ]
-  },
-  {
    "id": "leg_press_low_narrow",
    "name": "Leg press, feet low and narrow",
    "image": "Narrow_Stance_Leg_Press",
@@ -369,24 +360,6 @@
    "jump": "1 pin",
    "muscles": [
     "triceps"
-   ]
-  },
-  {
-   "id": "seated_cable_overhead_ext",
-   "name": "Seated single-arm cable overhead extension, back on upright bench",
-   "jump": "1 pin",
-   "muscles": [
-    "triceps"
-   ],
-   "perSide": true
-  },
-  {
-   "id": "seated_calf_raise",
-   "name": "Seated calf raise",
-   "image": "Seated_Calf_Raise",
-   "jump": "Smallest plate",
-   "muscles": [
-    "calves"
    ]
   },
   {
@@ -531,21 +504,10 @@
        "repsMin": 6,
        "repsMax": 10,
        "rpe": 8,
-       "restSec": 0,
+       "restSec": 105,
        "tempo": "3-1-1-0",
        "cue": "Pin shoulder blades back and down. Drive through mid-palm.",
        "warmupSets": 2
-      },
-      {
-       "exercise": "captains_chair_knee_raise",
-       "swap": "lying_bent_knee_leg_raise",
-       "sets": 3,
-       "repsMin": 10,
-       "repsMax": 15,
-       "rpe": 9,
-       "restSec": 120,
-       "tempo": "2-0-1-1",
-       "cue": "Curl pelvis up at the top. No swinging."
       }
      ]
     },
@@ -559,7 +521,7 @@
        "repsMin": 8,
        "repsMax": 12,
        "rpe": 8,
-       "restSec": 90,
+       "restSec": 75,
        "tempo": "3-1-1-0",
        "cue": "Reach a full stretch. Don't let shoulders roll forward."
       }
@@ -567,33 +529,6 @@
     },
     {
      "label": "3",
-     "items": [
-      {
-       "exercise": "pec_fly",
-       "swap": "flat_db_fly",
-       "sets": 3,
-       "repsMin": 10,
-       "repsMax": 15,
-       "rpe": 9,
-       "restSec": 0,
-       "tempo": "3-0-1-1",
-       "cue": "Squeeze 1 s with hands together. Elbows soft and fixed."
-      },
-      {
-       "exercise": "rope_pushdown",
-       "swap": "straight_bar_pushdown",
-       "sets": 3,
-       "repsMin": 10,
-       "repsMax": 12,
-       "rpe": 9,
-       "restSec": 45,
-       "tempo": "2-0-1-1",
-       "cue": "Elbows pinned to ribs. Split rope at the bottom."
-      }
-     ]
-    },
-    {
-     "label": "4",
      "items": [
       {
        "exercise": "low_high_cable_fly",
@@ -604,18 +539,61 @@
        "rpe": 9,
        "restSec": 0,
        "tempo": "2-0-1-1",
-       "cue": "Scoop up to chin height. Squeeze 1 s."
+       "cue": "Cable station. Scoop up to chin height. Skip on round 3."
       },
       {
-       "exercise": "seated_cable_overhead_ext",
-       "swap": "db_lying_triceps_ext",
+       "exercise": "rope_pushdown",
+       "swap": "straight_bar_pushdown",
        "sets": 3,
        "repsMin": 10,
        "repsMax": 12,
        "rpe": 9,
-       "restSec": 45,
+       "restSec": 30,
+       "tempo": "2-0-1-1",
+       "cue": "Same cable station. Elbows pinned."
+      }
+     ]
+    },
+    {
+     "label": "4",
+     "items": [
+      {
+       "exercise": "flat_db_fly",
+       "swap": "pec_fly",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 0,
+       "tempo": "3-0-1-1",
+       "cue": "One flat bench, DBs beside it. Full chest stretch."
+      },
+      {
+       "exercise": "db_lying_triceps_ext",
+       "swap": "rope_pushdown",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 12,
+       "rpe": 9,
+       "restSec": 30,
        "tempo": "3-0-1-0",
-       "cue": "Back on the pad, ribs down. Elbow points up."
+       "cue": "Same bench. Elbows point at the ceiling."
+      }
+     ]
+    },
+    {
+     "label": "5",
+     "items": [
+      {
+       "exercise": "captains_chair_knee_raise",
+       "swap": "lying_bent_knee_leg_raise",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 30,
+       "tempo": "2-0-1-1",
+       "cue": "Curl pelvis up at the top. No swinging."
       }
      ]
     }
@@ -633,25 +611,14 @@
       {
        "exercise": "lat_pulldown_neutral",
        "swap": "single_arm_cable_pulldown",
-       "sets": 4,
+       "sets": 3,
        "repsMin": 6,
        "repsMax": 10,
        "rpe": 8,
-       "restSec": 0,
+       "restSec": 105,
        "tempo": "3-0-1-1",
        "cue": "Pull elbows to back pockets. Chest stays tall.",
        "warmupSets": 2
-      },
-      {
-       "exercise": "dead_bug",
-       "swap": "rkc_plank",
-       "sets": 3,
-       "repsMin": 8,
-       "repsMax": 10,
-       "rpe": 8,
-       "restSec": 105,
-       "tempo": "3-0-3-0",
-       "cue": "Exhale fully. Low back stays pressed to floor."
       }
      ]
     },
@@ -683,7 +650,7 @@
        "rpe": 8,
        "restSec": 0,
        "tempo": "2-0-1-1",
-       "cue": "Torso tall, ribs down. Sweep the bar to your thighs."
+       "cue": "Cable station. Torso tall, ribs down."
       },
       {
        "exercise": "cable_curl_straight",
@@ -692,9 +659,9 @@
        "repsMin": 10,
        "repsMax": 12,
        "rpe": 9,
-       "restSec": 45,
+       "restSec": 30,
        "tempo": "3-0-1-1",
-       "cue": "Elbows stay at your sides. No hip drive."
+       "cue": "Same cable station. Elbows at your sides."
       }
      ]
     },
@@ -711,6 +678,33 @@
        "restSec": 45,
        "tempo": "3-0-1-1",
        "cue": "Arms hang straight down. Curl without moving the elbows."
+      }
+     ]
+    },
+    {
+     "label": "5",
+     "items": [
+      {
+       "exercise": "dead_bug",
+       "swap": "rkc_plank",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 0,
+       "tempo": "3-0-3-0",
+       "cue": "Floor mat. Low back pressed down."
+      },
+      {
+       "exercise": "ab_wheel_knees",
+       "swap": "stability_ball_rollout",
+       "sets": 3,
+       "repsMin": 8,
+       "repsMax": 12,
+       "rpe": 8,
+       "restSec": 30,
+       "tempo": "3-0-2-0",
+       "cue": "Same mat. Stop before low back arches."
       }
      ]
     }
@@ -732,21 +726,10 @@
        "repsMin": 6,
        "repsMax": 10,
        "rpe": 8,
-       "restSec": 0,
+       "restSec": 105,
        "tempo": "3-0-1-0",
        "cue": "Back flat on the pad. Press slightly forward of the face.",
        "warmupSets": 2
-      },
-      {
-       "exercise": "pallof_press",
-       "swap": "side_plank",
-       "sets": 3,
-       "repsMin": 10,
-       "repsMax": 10,
-       "rpe": 8,
-       "restSec": 105,
-       "tempo": "2-2-2-0",
-       "cue": "Hips square. Resist the turn. Hold 2 s."
       }
      ]
     },
@@ -755,14 +738,14 @@
      "items": [
       {
        "exercise": "seated_db_lateral",
-       "swap": "lean_away_cable_lateral",
+       "swap": "cable_y_raise",
        "sets": 3,
        "repsMin": 12,
        "repsMax": 15,
        "rpe": 9,
        "restSec": 0,
        "tempo": "2-0-1-1",
-       "cue": "Lead with elbows. Stop at shoulder height."
+       "cue": "One bench, DBs beside it. Lead with elbows."
       },
       {
        "exercise": "db_wrist_curl",
@@ -771,9 +754,9 @@
        "repsMin": 15,
        "repsMax": 20,
        "rpe": 9,
-       "restSec": 45,
+       "restSec": 30,
        "tempo": "2-0-1-1",
-       "cue": "Let the DB roll to fingertips. Curl back up."
+       "cue": "Same bench. Let the DB roll to fingertips."
       }
      ]
     },
@@ -782,15 +765,42 @@
      "items": [
       {
        "exercise": "cable_y_raise",
-       "swap": "seated_db_lateral",
+       "swap": "lean_away_cable_lateral",
        "sets": 3,
        "repsMin": 12,
        "repsMax": 15,
        "rpe": 9,
        "restSec": 0,
        "tempo": "2-0-1-1",
-       "cue": "Thumbs up. Raise in a Y, slightly in front."
+       "cue": "Cable station. Thumbs up."
       },
+      {
+       "exercise": "cable_reverse_curl",
+       "swap": "ez_reverse_curl",
+       "sets": 3,
+       "repsMin": 12,
+       "repsMax": 15,
+       "rpe": 9,
+       "restSec": 0,
+       "tempo": "2-0-1-1",
+       "cue": "Same cable station. Knuckles up."
+      },
+      {
+       "exercise": "pallof_press",
+       "swap": "side_plank",
+       "sets": 3,
+       "repsMin": 10,
+       "repsMax": 10,
+       "rpe": 8,
+       "restSec": 30,
+       "tempo": "2-2-2-0",
+       "cue": "Same cable station. Hips square, hold 2 s."
+      }
+     ]
+    },
+    {
+     "label": "4",
+     "items": [
       {
        "exercise": "reverse_pec_deck",
        "swap": "cable_rear_delt_fly",
@@ -801,22 +811,6 @@
        "restSec": 45,
        "tempo": "2-0-1-1",
        "cue": "Arms wide and long. Don't shrug."
-      }
-     ]
-    },
-    {
-     "label": "4",
-     "items": [
-      {
-       "exercise": "ez_reverse_curl",
-       "swap": "cable_reverse_curl",
-       "sets": 3,
-       "repsMin": 12,
-       "repsMax": 15,
-       "rpe": 9,
-       "restSec": 45,
-       "tempo": "2-0-1-1",
-       "cue": "Knuckles up. Wrists straight."
       }
      ]
     }
@@ -838,21 +832,10 @@
        "repsMin": 8,
        "repsMax": 12,
        "rpe": 8,
-       "restSec": 0,
+       "restSec": 120,
        "tempo": "3-1-1-0",
        "cue": "Stop before your low back peels off the pad.",
        "warmupSets": 2
-      },
-      {
-       "exercise": "seated_calf_raise",
-       "swap": "leg_press_calf_press",
-       "sets": 3,
-       "repsMin": 10,
-       "repsMax": 15,
-       "rpe": 9,
-       "restSec": 120,
-       "tempo": "2-2-1-1",
-       "cue": "2 s stretch at the bottom. Full range."
       }
      ]
     },
@@ -866,21 +849,9 @@
        "repsMin": 8,
        "repsMax": 12,
        "rpe": 8,
-       "restSec": 0,
-       "tempo": "2-0-1-2",
-       "cue": "Ribs down. Stop at hip lockout. No arch.",
-       "warmupSets": 1
-      },
-      {
-       "exercise": "ab_wheel_knees",
-       "swap": "stability_ball_rollout",
-       "sets": 3,
-       "repsMin": 8,
-       "repsMax": 12,
-       "rpe": 8,
        "restSec": 105,
-       "tempo": "3-0-2-0",
-       "cue": "Squeeze glutes. Stop before low back arches."
+       "tempo": "2-0-1-2",
+       "cue": "Ribs down. Stop at hip lockout. No arch."
       }
      ]
     },
@@ -894,7 +865,7 @@
        "repsMin": 8,
        "repsMax": 12,
        "rpe": 8,
-       "restSec": 60,
+       "restSec": 45,
        "tempo": "3-0-1-0",
        "cue": "Torso upright. Back knee straight down."
       }
@@ -910,10 +881,15 @@
        "repsMin": 12,
        "repsMax": 15,
        "rpe": 9,
-       "restSec": 0,
+       "restSec": 45,
        "tempo": "2-0-1-1",
        "cue": "Hold 1 s at the top. Hips stay on seat."
-      },
+      }
+     ]
+    },
+    {
+     "label": "5",
+     "items": [
       {
        "exercise": "seated_leg_curl",
        "swap": "standing_cable_leg_curl",
@@ -947,7 +923,7 @@
        "rpe": 9,
        "restSec": 0,
        "tempo": "2-0-1-1",
-       "cue": "Curl pelvis up. Lower slowly."
+       "cue": "Curl pelvis up at the top. No swinging."
       },
       {
        "exercise": "pallof_press",
@@ -956,7 +932,7 @@
        "repsMin": 10,
        "repsMax": 10,
        "rpe": 8,
-       "restSec": 60,
+       "restSec": 30,
        "tempo": "2-2-2-0",
        "cue": "Hips square. Resist the turn. Hold 2 s."
       }
@@ -983,7 +959,7 @@
        "repsMin": 15,
        "repsMax": 20,
        "rpe": 7,
-       "restSec": 60,
+       "restSec": 30,
        "tempo": "2-0-1-1",
        "cue": "Arms wide and long. Don't shrug."
       }

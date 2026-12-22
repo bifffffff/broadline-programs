@@ -5,15 +5,15 @@
       "id": "upper-lower",
       "name": "Size & Aesthetics: Upper/Lower",
       "file": "programs/upper-lower.json",
-      "version": "2026-12-18",
-      "sha256": "a481306acde5dea93366fc3a7ce3c39beb708494a35f0f3ef64c2722fad1de04"
+      "version": "2026-12-22",
+      "sha256": "b09509cafc6ebe36b533dd136d3622ddd533a1638594472ef84fdafeccf1cbd6"
     },
     {
       "id": "body-part-split",
       "name": "Body-Part Split",
       "file": "programs/body-part-split.json",
-      "version": "2026-12-18",
-      "sha256": "b2a0940bb77b1d1aab3995b1ab7e3ee3c1511885dbd0fdc14aeb84073d602b2b"
+      "version": "2026-12-22",
+      "sha256": "6a391c980e2be5f2d0834a3c44859075cff92c619523a3cb41e29a255c89600c"
     }
   ]
 }
